@@ -3,7 +3,7 @@
 ***
 
 #**LINK PARA O JOGO: [R17: O Sobrevivente](https://tiagop85.github.io/R17)**
-![](https://github.com/tiagop85/FlappyNyan/blob/master/imagens/banner/banner.png)
+![R17](https://github.com/tiagop85/FlappyNyan/blob/master/imagens/banner/banner.png)
 
 ## OBJETIVO:
 * Ajude o robô R17 a recuperar sua nave e escapar do Planeta P137! Comece recuperando botas, arma e a chave da nave. Após isso, leve o R17 até a sua nave antes que seja tarde demais!
@@ -15,6 +15,10 @@
 * TIRO: Ctrl ou tecla "W"
 
 ## DESENVOLVEDORES:
-* Dayvison Lemos
-* Thomas Cordeiro
-* Tiago Parente
+* [https://www.facebook.com/dayvison.lemos](Dayvison Lemos)
+* [Thomas Silva](https://www.facebook.com/thomasilva)
+* [Tiago Parente](https://www.facebook.com/tiago.parente.85)
+
+***
+#**OUTROS JOGOS: [https://tiagop85.github.io/](https://tiagop85.github.io/)**
+***
