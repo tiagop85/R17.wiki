@@ -2,7 +2,7 @@
 #**OUTROS JOGOS: [https://tiagop85.github.io/](https://tiagop85.github.io/)**
 ***
 
-#**LINK PARA O JOGO: [R17: O SOBREVIVENTE](https://tiagop85.github.io/R17)**
+#**LINK PARA O JOGO 3: [R17: O SOBREVIVENTE](https://tiagop85.github.io/R17)**
 ![R17](https://github.com/tiagop85/FlappyNyan/blob/master/imagens/banner/banner.png)
 
 ## OBJETIVO:
